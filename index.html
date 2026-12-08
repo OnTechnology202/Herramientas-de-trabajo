@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería interactiva - Banco y herramientas</title>
+  <link rel="stylesheet" href="css/gallery.css">
+  <script src="js/gallery.js"></script>
+</head>
+<body>
+
+  <main class="contenedor">
+    <h1>Mis herramientas de trabajo</h1>
+    <div id="image">
+      Pasa el cursor sobre una imagen o navega con Tab para mostrarla aquí.
+    </div>
+
+    <div class="galeria">
+      <img class="preview" src="Imagenes/Fuente.jpg" alt="Fuente de alimentación de laboratorio en el banco de pruebas" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="Imagenes/multimetro.webp" alt="Multímetro digital utilizado para mediciones eléctricas y de continuidad" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="Imagenes/powerZ.jpg" alt="Medidor USB Power-Z para diagnóstico de carga y protocolos" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="Imagenes/soldadura.jpg" alt="Estación de soldadura para trabajo a nivel de componentes en placas" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="Imagenes/Svod4.jpg" alt="Programador SVOD4 conectado para lectura y escritura de firmware" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="Imagenes/Work-Station.jpg" alt="Estación de trabajo organizada para diagnóstico y reparación de hardware" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+    </div>
+  </main>
+
+</body>
+</html>
